@@ -1,0 +1,20 @@
+{
+  "HomePage": {
+    "title": "Chào mừng đến với Next.js 16",
+    "description": "Giải pháp Landing Page tối ưu."
+  },
+  "Navbar": {
+    "home": "Trang chủ",
+    "introduce": "Giới thiệu"
+  },
+  "Menu": {
+    "home": "Trang chủ",
+    "introduce": "Giới thiệu",
+    "special": "Trải nghiệm đặc biệt",
+    "game": "Trò chơi",
+    "service": "Dịch vụ",
+    "price": "Bảng giá",
+    "news": "Tin tức",
+    "recruit": "Tuyển dụng và liên hệ"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "HomePage": {
+    "title": "Welcome to Nextjs 16",
+    "description": "This is suoi tien pages"
+  },
+  "Navbar": {
+    "home": "Home",
+    "introduce": "Introduce"
+  },
+  "Menu": {
+    "home": "Home",
+    "introduce": "Introduce",
+    "special": "Special",
+    "game": "Game",
+    "service": "Service",
+    "price": "Price",
+    "news": "News",
+    "recruit": "Recruit"
+  }
+}
